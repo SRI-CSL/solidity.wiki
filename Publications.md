@@ -8,7 +8,7 @@ _Note that the Solidity language and solc-verify is also changing rapidly. For u
   _Extending the specification and verification capabilities to reason about contracts with events._
 - [Solidity Summit 2020](solidity-summit.ethereum.org/): **solc-verify, a source-level formal verification tool for Solidity smart contracts** [[Talk]](https://www.youtube.com/watch?v=1q2gSm3NuQA) [[Demo]](https://github.com/hajduakos/solidity-summit-demo)  
   _A developer-oriented demo and talk on the usage of the tool._
-- [ESOP 2020](https://www.etaps.org/2020/esop): **SMT-Friendly Formalization of the Solidity Memory Model** [[PDF]](https://arxiv.org/abs/2001.03256)  
+- [ESOP 2020](https://www.etaps.org/2020/esop): **SMT-Friendly Formalization of the Solidity Memory Model** [[PDF]](https://arxiv.org/abs/2001.03256) [[Tests]](https://github.com/dddejan/solidity-semantics-tests)  
   _Formalization of reference types (e.g., arrays, mappings, structs) and the memory model (storage and memory data locations)._
   - Also presented at [SMT 2020](http://smt-workshop.cs.uiowa.edu/2020/) [[Talk]](https://youtu.be/B3ML9vGituk?t=626)
   - Also presented at [WoSCA 2020](https://conf.researchr.org/track/issta-2020/issta-2020-wosca) [[Talk]](https://youtu.be/-ojRvTrFfqU?t=1900)
