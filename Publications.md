@@ -6,7 +6,7 @@ _Note that the Solidity language and solc-verify is also changing rapidly. For u
 
 - [FMBC 2020](https://fmbc.gitlab.io/2020/): **Formal Specification and Verification of Solidity Contracts with Events** [[PDF]](https://drops.dagstuhl.de/opus/volltexte/2020/13415/pdf/OASIcs-FMBC-2020-2.pdf) [[Talk]](https://youtu.be/NNytwVBZ1no)  
   _Extending the specification and verification capabilities to reason about contracts with events._
-- [Solidity Summit 2020](solidity-summit.ethereum.org/): **solc-verify, a source-level formal verification tool for Solidity smart contracts** [[Talk]](https://www.youtube.com/watch?v=1q2gSm3NuQA)  
+- [Solidity Summit 2020](solidity-summit.ethereum.org/): **solc-verify, a source-level formal verification tool for Solidity smart contracts** [[Talk]](https://www.youtube.com/watch?v=1q2gSm3NuQA) [[Demo]](https://github.com/hajduakos/solidity-summit-demo)  
   _A developer-oriented demo and talk on the usage of the tool._
 - [ESOP 2020](https://www.etaps.org/2020/esop): **SMT-Friendly Formalization of the Solidity Memory Model** [[PDF]](https://arxiv.org/abs/2001.03256)  
   _Formalization of reference types (e.g., arrays, mappings, structs) and the memory model (storage and memory data locations)._
